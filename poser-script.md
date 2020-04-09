@@ -2,12 +2,12 @@ the poser script is used to send pose and input data to the [driver](https://git
 
 the poser script could also be used for tracking(depends on how you implement it)
 
-The poser script will get this special treatment by the server:
+The poser script will get this special treatment by the [server](https://github.com/okawo80085/hobo_vr/wiki/server):
 * The ability to send messages to the [driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver)
 * The ability to receive [haptic signals](https://github.com/okawo80085/hobo_vr/wiki/driver-haptic-signal-output), and other messages, from the [driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver)
 
 Any tcp socket will be considered a poser script if:
-* It's connected to the same server the [driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver) is connected to
+* It's connected to the same [server](https://github.com/okawo80085/hobo_vr/wiki/server) the [driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver) is connected to
 * It's been identified by the server as a poser via id messages
 * The messages it sends out follow the poser message structure
 

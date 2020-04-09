@@ -1,6 +1,6 @@
 hobo_vr driver is made to simulate a pair for vive wand controllers and a customizable hmd
 
-and since the driver is made with virtual hardware in mind, it expects to get all inputs for the aforementioned virtual hardware from a poser script
+and since the driver is made with virtual hardware in mind, it expects to get all inputs for the aforementioned virtual hardware from a [poser script](https://github.com/okawo80085/hobo_vr/wiki/poser-script)
 
 the driver will also output [haptic signals](https://github.com/okawo80085/hobo_vr/wiki/driver-haptic-signal-output)
 

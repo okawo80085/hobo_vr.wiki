@@ -27,4 +27,15 @@ All hmd settings in the config:
 * `"ZoomHeight"` sets the lens distortion zoom height
 
 ### server
-`com_server.py` is the server script, right now it needs to be run on the same machine the driver is installed on
+[server overview](https://github.com/okawo80085/hobo_vr/wiki/server)
+
+### setup/installation
+```
+1. install steamvr through steam
+2. go to "{steamvr installation directory}\bin\win64\"
+3. open the console and run: .\vrpathreg.exe adddriver {full path to "sample/" directory}
+(optional) 4. to see all registered paths run: .\vrpathreg.exe
+
+if you want to uninstall the driver run: .\vrpathreg.exe removedriver {full path to "sample/" directory}
+to list all commands for vrpathreg run: .\vrpathreg.exe --help
+```

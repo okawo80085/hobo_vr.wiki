@@ -9,5 +9,22 @@ the driver will also output [haptic signals](https://github.com/okawo80085/hobo_
 ### hmd customization
 `sample/resources/settings/default.vrsettings` is the config file you would want to modify if you need to change, for example lens distortion coefficients
 
+All hmd settings in the config:
+* `"enable"` enable/disable the driver
+* `"serialNumber"` sets the serial number of the headset
+* `"modelNumber"` sets the model number of the headset
+* `"windowX"` sets where the headset view window spawns
+* `"windowY"` sets where the headset view window spawns
+* `"windowWidth"` sets the overall headset view window resolution width
+* `"windowHeight"` sets the overall headset view window resolution height
+* `"renderWidth"` sets the headset view per eye resolution width
+* `"renderHeight"` sets the headset view per eye resolution height
+* `"secondsFromVsyncToPhotons"` sets the display response time, default is set to 90hz
+* `"displayFrequency"` sets display frequency
+* `"DistortionK1"` sets the `k1` lens distortion coefficient
+* `"DistortionK2"` sets the `k1` lens distortion coefficient
+* `"ZoomWidth"` sets the lens distortion zoom width
+* `"ZoomHeight"` sets the lens distortion zoom height
+
 ### server
-`com_server.py` is the server script, right now it needs to run on the same machine the driver is installed on
+`com_server.py` is the server script, right now it needs to be run on the same machine the driver is installed on

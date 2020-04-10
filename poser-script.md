@@ -1,4 +1,4 @@
-the poser script is used to send pose and input data to the [driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver)
+the poser script is used to send pose and input data to the [driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver) through the [server](https://github.com/okawo80085/hobo_vr/wiki/server)
 
 the poser script could also be used for tracking(depends on how you implement it)
 

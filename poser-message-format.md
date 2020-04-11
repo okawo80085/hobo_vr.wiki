@@ -1,4 +1,4 @@
-since the [poser](https://github.com/okawo80085/hobo_vr/wiki/poser-script) is meant to send commands to the [driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver), it is expected to follow the message structure a [driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver) can understand
+since the [poser](https://github.com/okawo80085/hobo_vr/wiki/poser-script) is meant to send commands to the [driver](https://github.com/okawo80085/hobo_vr/wiki/driver), it is expected to follow the message structure a [driver](https://github.com/okawo80085/hobo_vr/wiki/driver) can understand
 
 the [poser script](https://github.com/okawo80085/hobo_vr/wiki/poser-script) is expected to output messages in this format only
 

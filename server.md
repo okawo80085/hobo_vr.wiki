@@ -12,7 +12,7 @@ the end of the message is denoted by the `\n` character, every message needs to 
 ### id messages
 the first message an incoming socket connection sends is considered an id message
 
-right now id messages are only used to isolate traffic between [the driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver) and [the poser](https://github.com/okawo80085/hobo_vr/wiki/poser-script)
+right now id messages are only used to isolate traffic between the [driver](https://github.com/okawo80085/hobo_vr/wiki/driver) and the [poser](https://github.com/okawo80085/hobo_vr/wiki/poser-script)
 
 ### setup
-run `com_server.py` on the same machine [the driver](https://github.com/okawo80085/hobo_vr/wiki/hobo_vr-driver) is installed
+run `com_server.py` on the same machine the [driver](https://github.com/okawo80085/hobo_vr/wiki/driver) is installed

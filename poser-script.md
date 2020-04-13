@@ -8,7 +8,7 @@ The poser script will get this special treatment by the [server](https://github.
 
 Any tcp socket will be considered a poser script if:
 * It's connected to the same [server](https://github.com/okawo80085/hobo_vr/wiki/server) the [driver](https://github.com/okawo80085/hobo_vr/wiki/driver) is connected to
-* It's been identified by the server as a poser via id messages
+* It's been identified by the server as a poser via [id messages](https://github.com/okawo80085/hobo_vr/wiki/server-id-messages)
 * The messages it sends out follow the [poser message structure](https://github.com/okawo80085/hobo_vr/wiki/poser-message-format)
 
 ### poser template

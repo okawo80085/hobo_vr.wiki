@@ -1,4 +1,4 @@
-hobo_vr supports haptic signal output for it's virtual controllers
+hobo_vr driver supports haptic signal output for it's virtual controllers
 
 right now there are only 2 haptic signals(one per controller), these signals are sent out by the driver trough the server but only the poser script can receive them
 

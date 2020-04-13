@@ -1,4 +1,4 @@
-`com_server.py` is tcp socket server written in python, supports string messages only
+`com_server.py` is tcp socket server written in python, supports string messages only,
 examples:
 ```
 "this is considered data lol\n"

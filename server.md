@@ -13,4 +13,4 @@ the end of the message is denoted by the `\n` character, every message needs to 
 [id message overview](https://github.com/okawo80085/hobo_vr/wiki/server-id-messages)
 
 ### setup
-run `python -m pyVr.server` on the same machine the [driver](https://github.com/okawo80085/hobo_vr/wiki/driver) is installed
+run `vrserver` on the same machine the [driver](https://github.com/okawo80085/hobo_vr/wiki/driver) is installed

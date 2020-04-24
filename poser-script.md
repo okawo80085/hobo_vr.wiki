@@ -14,6 +14,6 @@ Any tcp socket will be considered a poser script if:
 ### poser template
 you are not required to use this template
 
-but if you're ok with python and don't want to write the entire poser script from scratch here it is: [`poserTemplate.py`](https://github.com/okawo80085/hobo_vr/blob/master/examples/poserTemplateOld.py)
+but if you're ok with python and don't want to write the entire poser script from scratch here it is: [`poserTemplate.py`](https://github.com/okawo80085/hobo_vr/blob/master/examples/poserTemplate.py)
 
 read the comments, for more examples/references check out the [poser script](https://github.com/okawo80085/hobo_vr/blob/master/poseTracker.py) made for my hardware, and good luck

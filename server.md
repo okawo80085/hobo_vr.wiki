@@ -1,4 +1,4 @@
-`pyVr.server` is tcp socket server written in python, supports string messages only,
+`pyVr server` is tcp socket server written in python, supports string messages only,
 examples:
 ```
 "this is considered data lol\n"
@@ -13,4 +13,4 @@ the end of the message is denoted by the `\n` character, every message needs to 
 [id message overview](https://github.com/okawo80085/hobo_vr/wiki/server-id-messages)
 
 ### setup
-run `vrserver` on the same machine the [driver](https://github.com/okawo80085/hobo_vr/wiki/driver) is installed
+run `pyvr server` on the same machine the [driver](https://github.com/okawo80085/hobo_vr/wiki/driver) is installed

@@ -22,7 +22,7 @@ All hmd settings in the config:
 * `"secondsFromVsyncToPhotons"` sets the display response time, default is set to 90hz
 * `"displayFrequency"` sets display frequency
 * `"DistortionK1"` sets the `k1` lens distortion coefficient
-* `"DistortionK2"` sets the `k1` lens distortion coefficient
+* `"DistortionK2"` sets the `k2` lens distortion coefficient
 * `"ZoomWidth"` sets the lens distortion zoom width
 * `"ZoomHeight"` sets the lens distortion zoom height
 

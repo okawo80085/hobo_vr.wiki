@@ -33,14 +33,14 @@ also take a look at all available settings
 
 also now that i think about it steamvr will most likely make you run room setup on first launch...
 
-## posers
-right now if you look at the headset view you will notice that it is stationary, that's because the driver is awaiting messages from a poser
+## `posers`
+right now if you look at the headset view you will notice that it is stationary, that's because the driver is awaiting messages from a `poser`
 
 as a test you can run `poserClient.py` from examples, if all is well you should get something [like this](https://youtu.be/LTsOZpNhrDg)
 
-if you're getting rubberbanding with `poserClient.py` i recommend you try to change the send delay for the poser
+if you're getting rubberbanding with `poserClient.py` i recommend you try to change the send delay for the `poser`
 
-further more if you want to implement your own tracking solution i recommend you use one of the poser templates in `virtualreality.templates`, also check out the poser examples
+further more if you want to implement your own tracking solution i recommend you use one of the `poser` templates in `virtualreality.templates`, also check out the `poser` examples
 
 ## debugger
 there is also a "debugger", it's in examples, called `less_crude_demo.py`, it can be run in parallel with steamvr

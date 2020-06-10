@@ -26,8 +26,12 @@ if all is well you should get a s small `steamvr status` window and a `headset v
 
 there should be 3 devices in the status window(hmd + 2 controllers), they should all have green infill indicating everything is working
 
+![steamvr_status_window.png](https://github.com/okawo80085/hobo_vr/blob/master/images/steamvr_status_window.png)
+
 ## first time settings
 when you first launch steamvr you may wanna adjust the timeout settings for the hmd
+
+![steamvr_timeout_settings.png](https://github.com/okawo80085/hobo_vr/blob/master/images/steamvr_timeout_settings.png)
 
 also take a look at all available settings
 

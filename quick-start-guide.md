@@ -6,7 +6,7 @@ now you need to install the hobo_vr driver for steamvr
 to do that you need to:
 1. clone this repo
 2. make sure steam is closed
-3. use steam's `vrpathreg.exe`(usually this tool is in `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64`) to register the driver by running: `vrpathreg.exe "full path to the sample directory of the cloned repo"`
+3. use steam's `vrpathreg.exe`(usually this tool is in `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64`) to register the driver by running: `vrpathreg.exe adddriver "full path to the sample directory of the cloned repo"`
 
 now, even tho the driver is installed it won't work, because this thing needs a tcp socket server running to operate
 

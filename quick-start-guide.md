@@ -1,20 +1,41 @@
 ## initial setup
-before anything... install steamvr through steam
+Software required:
+* [python](https://www.python.org/downloads/)
+* [steamvr](https://store.steampowered.com/app/250820/SteamVR/)
 
-now you need to install the hobo_vr driver for steamvr
+### Setting up the VR driver
 
-to do that you need to:
-1. clone this repo
-2. make sure steam is closed
-3. use steam's `vrpathreg.exe`(usually this tool is in `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64`) to register the driver by running: `vrpathreg.exe adddriver "full path to the sample directory of the cloned repo"`
+Clone the repo
+```
+git clone https://github.com/okawo80085/hobo_vr
+```
 
-now, even tho the driver is installed it won't work, because this thing needs a tcp socket server running to operate
+#### win
+open a command prompt in `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64`
 
-to install the server(and all other helpful utilities) run `python setup.py install --user` in the root of this repo, it will install the `virtualreality` python package
+Enter command
+```
+vrpathreg.exe adddriver "pathtocloneddirector\sample"
+```
 
-then to run the server:
-1. open a console
-2. run `pyvr server` to just run the server or `python -m virtualreality.server -d` to run it in "debug" mode
+#### linux
+driver support coming soon
+
+### Installing the python server
+open a command prompt(a terminal if you are on linux) in the root of the hobo_vr folder
+
+and execute this command:
+```
+python setup.py install --user
+```
+Make sure you're still in root of the folder and run command 
+```
+pyvr server
+```
+Or for debug mode.
+```
+python -m virtualreality.server -d
+```
 
 ## running vr.. ?
 now that everything needed is installed:
@@ -33,14 +54,17 @@ when you first launch steamvr you may wanna adjust the timeout settings for the 
 
 ![steamvr_timeout_settings.png](https://github.com/okawo80085/hobo_vr/blob/master/images/steamvr_timeout_settings.png)
 
-also take a look at all available settings
+you may also want to take a look at all the available settings
 
-also now that i think about it steamvr will most likely make you run room setup on first launch...
+also now that i think about it steamvr will most likely make you run room setup on first launch...([there is a "helper" poser script for room setup tho](https://github.com/okawo80085/hobo_vr/blob/master/examples/poser_draw_room_boundaries.py))
 
 ## `posers`
 right now if you look at the headset view you will notice that it is stationary, that's because the driver is awaiting messages from a `poser`
 
-as a test you can run `poserClient.py` from examples, if all is well you should get something [like this](https://youtu.be/LTsOZpNhrDg)
+as a test you can run `poserClient.py` from examples, if all is well you should get something like this
+
+[![example vod](https://img.youtube.com/vi/LTsOZpNhrDg/0.jpg)](https://www.youtube.com/watch?v=LTsOZpNhrDg)
+
 
 if you're getting rubberbanding with `poserClient.py` i recommend you try to change the send delay for the `poser`
 
@@ -49,7 +73,9 @@ further more if you want to implement your own tracking solution i recommend you
 ## debugger
 there is also a "debugger", it's in examples, called `less_crude_demo.py`, it can be run in parallel with steamvr
 
-looks something like [this](https://youtu.be/5WzN1XDXqbw)
+looks something like this
+
+[![debugger vod](https://img.youtube.com/vi/5WzN1XDXqbw/0.jpg)](https://www.youtube.com/watch?v=5WzN1XDXqbw)
 
 ## last header
 if you get any questions or can't figure something out feel free to raise an issue

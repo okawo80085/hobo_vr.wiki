@@ -13,7 +13,7 @@ git clone https://github.com/okawo80085/hobo_vr
 #### win
 open a command prompt in `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64`
 
-Enter command
+Enter command and execute this command:
 ```
 vrpathreg.exe adddriver "pathtocloneddirector\sample"
 ```

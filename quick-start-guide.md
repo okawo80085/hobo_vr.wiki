@@ -15,11 +15,11 @@ open a command prompt in `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\
 
 Enter command and execute this command:
 ```
-vrpathreg.exe adddriver "pathtocloneddirector\sample"
+vrpathreg.exe adddriver "pathtocloneddirector\hobovr"
 ```
 
 #### linux
-driver support coming soon
+~~driver support coming soon~~, linux is supported, im just too lazy to update the guide..
 
 ### Installing the python server
 open a command prompt(a terminal if you are on linux) in the root of the hobo_vr folder

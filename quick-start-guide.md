@@ -1,6 +1,6 @@
 ## initial setup
 Software required:
-* [python](https://www.python.org/downloads/)
+* [python 3.7.x](https://www.python.org/downloads/)
 * [steamvr](https://store.steampowered.com/app/250820/SteamVR/)
 
 ### Setting up the VR driver

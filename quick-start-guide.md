@@ -26,11 +26,11 @@ open a command prompt(a terminal if you are on linux) in the root of the hobo_vr
 
 and execute this command:
 ```
-python setup.py install --user
+pip install virtualreality==0.0.4
 ```
 Make sure you're still in root of the folder and run command 
 ```
-pyvr server
+python -m virtualreality.server
 ```
 Or for debug mode.
 ```
@@ -39,9 +39,10 @@ python -m virtualreality.server -d
 
 ## running vr.. ?
 now that everything needed is installed:
-1. make sure the server is running
+1. make sure the server and a poser are running
 2. open steam(if it wasn't already running)
-3. open steamvr, either through the library or by pressing the vr icon near your wallet balance or by pressing the `*` numpad key
+3. open steamvr, either through the library or by pressing the vr icon near your wallet balance
+4. if you have no image or the screen is black and it seems static, close steam and go to step 2
 
 if all is well you should get a s small `steamvr status` window and a `headset view` window(if the view is solid red click on it)
 
@@ -63,7 +64,7 @@ right now if you look at the headset view you will notice that it is stationary,
 
 as a test you can run `poserClient.py` from examples, if all is well you should get something like this
 
-[![example vod](https://img.youtube.com/vi/LTsOZpNhrDg/0.jpg)](https://www.youtube.com/watch?v=LTsOZpNhrDg)
+[![example vod](https://img.youtube.com/vi/oHYMvZv_iw0/0.jpg)](https://www.youtube.com/watch?v=oHYMvZv_iw0)
 
 
 if you're getting rubberbanding with `poserClient.py` i recommend you try to change the send delay for the `poser`

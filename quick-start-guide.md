@@ -13,36 +13,45 @@ git clone https://github.com/okawo80085/hobo_vr
 #### win
 open a command prompt in `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64`
 
-Enter command and execute this command:
+Enter and execute this command:
 ```
-vrpathreg.exe adddriver "pathtocloneddirector\hobovr"
+vrpathreg.exe adddriver "full\path\to\where\you\cloned\hobo_vr\hobovr"
 ```
 
 #### linux
-~~driver support coming soon~~, linux is supported, im just too lazy to update the guide..
+open a terminal in `~/.local/share/Steam/steamapps/common/SteamVR/bin/linux64/`
 
-### Installing the python server
-open a command prompt(a terminal if you are on linux) in the root of the hobo_vr folder
+then run this command:
+```
+./vrpathreg adddriver "full/path/to/where/you/cloned/hobo_vr/hobovr"
+```
+
+also if you're on linux you can use python shipped with your distro
+
+### setting up the python side
+open a command prompt(a terminal if you are on linux)
 
 and execute this command:
 ```
 pip install virtualreality==0.0.4
 ```
-Make sure you're still in root of the folder and run command 
+
+#### running the server
+open a command prompt(or a terminal if you're on linux) and run this this command:
 ```
 python -m virtualreality.server
 ```
-Or for debug mode.
+or this to run it in debug mode:
 ```
 python -m virtualreality.server -d
 ```
 
 ## running vr.. ?
 now that everything needed is installed:
-1. make sure the server and a poser are running
+1. make sure the server is running
 2. open steam(if it wasn't already running)
 3. open steamvr, either through the library or by pressing the vr icon near your wallet balance
-4. if you have no image or the screen is black and it seems static, close steam and go to step 2
+4. if you have no image or the screen is black and it seems static, close steamvr and go to step 2
 
 if all is well you should get a s small `steamvr status` window and a `headset view` window(if the view is solid red click on it)
 
@@ -72,13 +81,13 @@ if you're getting rubberbanding with `poserClient.py` i recommend you try to cha
 further more if you want to implement your own tracking solution i recommend you use one of the `poser` templates in `virtualreality.templates`, also check out the `poser` examples
 
 ## debugger
-there is also a "debugger", it's in examples, called `less_crude_demo.py`, it can be run in parallel with steamvr
+there is also a "debugger", it's in examples, called `fake_driver.py`, it can be run in parallel with steamvr
 
 looks something like this
 
 [![debugger vod](https://img.youtube.com/vi/5WzN1XDXqbw/0.jpg)](https://www.youtube.com/watch?v=5WzN1XDXqbw)
 
 ## last header
-if you get any questions or can't figure something out feel free to raise an issue
+if you get any questions or can't figure something out feel free to raise an issue or get in touch
 
 P.S. `virtualreality` has next to no documentation apart from doc strings and code comments, but it has allot of useful utilities, so yeah...

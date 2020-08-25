@@ -11,17 +11,12 @@ git clone https://github.com/okawo80085/hobo_vr
 ```
 
 #### win
-open a command prompt in `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64`
-
-Enter and execute this command:
-```
-vrpathreg.exe adddriver "full\path\to\where\you\cloned\hobo_vr\hobovr"
-```
+double click the `driver_register_win.bat` file
 
 #### linux
-open a terminal in `~/.local/share/Steam/steamapps/common/SteamVR/bin/linux64/`
+use the `vrpathreg` tool to register the `hobo_vr/hobovr` directory, its in `~/.local/share/Steam/steamapps/common/SteamVR/bin/linux64/`, i believe in you :]
 
-then run this command:
+the command will look something like this:
 ```
 ./vrpathreg adddriver "full/path/to/where/you/cloned/hobo_vr/hobovr"
 ```

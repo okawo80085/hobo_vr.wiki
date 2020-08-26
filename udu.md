@@ -33,22 +33,18 @@ this will configure the poser client with 3 device: 1 hmd, 2 controllers, 0 trac
 
 > wait there are trackers now???
 
-im glad i asked that. yes indeed, there is a device type `tracker` now
+im glad i asked that. yes indeed, there are `trackers` now
 
 and adding them is simple, see?
 ```python
 poser = templates.UduPoserClient('h c c t t t') # 1 hmd, 2 controllers, 3 trackers
 ```
 
-they don't have to be in that order btw, they just have to completely match this regex: `([htc][ ])*([htc]$)`
-
-but now you're probably wondering
+devices don't have to be in that order btw, your device list manifest just has to completely match this regex: `([htc][ ])*([htc]$)`
 
 > how do i control the devices now?
 
-good question me. all poses are now in a member list of the template, they are ordered(and correspond to) devices in that device list manifest string
-
-oh and its called `poses`
+good question me. all poses are now stored `poses` member list of the poser template, they are ordered(and correspond to) devices in that device list manifest string
 
 ### step 1.5)
 run your new poser
@@ -70,7 +66,7 @@ now you need to tell the driver about what you did to the poser
 how?
 
 simple:
-1. in the driver config(`hobo_vr/hobovr/resources/settings/default.vrsettings`)
+1. in the driver config `hobo_vr/hobovr/resources/settings/default.vrsettings`
 2. change `DeviceManifestList` value to the pose struct that your poser gave you
 3. save and close the file
 

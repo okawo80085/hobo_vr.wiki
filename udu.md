@@ -11,7 +11,7 @@ while the normal case looks like this
 
 it allows you to change steamvr devices(not on the fly, you will need to restart steamvr for changes to take effect) while still maintaining full control over them
 
-> **⚠️WARNING⚠️ don *NOT* do this if you're new to hobo_vr's posers or python, posers are complicated enough as is ⚠️WARNING⚠️**
+> **⚠️WARNING⚠️ don *NOT* do this if you're new to hobo_vr's posers or python ⚠️WARNING⚠️**
 
 # how do i use it?
 its simple really(don't worry, i'm lying)

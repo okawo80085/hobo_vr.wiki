@@ -27,7 +27,7 @@ or
 
 this poser type needs you to provide a device list manifest string, example(this is from `examples/uduPoserClient.py`):
 ```python
-poser = templates.UduPoserClient('h c c') # devices setup identical to normal posers
+poser = virtualreality.templates.UduPoserClient('h c c') # devices setup identical to normal posers
 ```
 this will configure the poser client with 3 device: 1 hmd, 2 controllers, 0 trackers
 
@@ -37,14 +37,14 @@ im glad i asked that. yes indeed, there are `trackers` now
 
 and adding them is simple, see?
 ```python
-poser = templates.UduPoserClient('h c c t t t') # 1 hmd, 2 controllers, 3 trackers
+poser = virtualreality.templates.UduPoserClient('h c c t t t') # 1 hmd, 2 controllers, 3 trackers
 ```
 
 devices don't have to be in that order btw, your device list manifest just has to completely match this regex: `([htc][ ])*([htc]$)`
 
-> how do i control the devices now?
+> thats good and all, but how do i control the devices now?
 
-good question me. all poses are now stored `poses` member list of the poser template, they are ordered(and correspond to) devices in that device list manifest string
+good question me. all poses are now stored in the `poses` member list of the poser template, they are ordered(and correspond to) devices in that device list manifest string
 
 ### step 1.5)
 run your new poser

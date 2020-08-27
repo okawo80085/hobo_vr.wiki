@@ -46,6 +46,8 @@ devices don't have to be in that order btw, your device list manifest just has t
 
 good question me. all poses are now stored in the `poses` member list of the poser template, they are ordered(and correspond to) devices in that device list manifest string
 
+[take a look at how `uduPoserClient.py` does it](https://github.com/okawo80085/hobo_vr/blob/master/examples/uduPoserClient.py)
+
 ### step 1.5)
 run your new poser
 

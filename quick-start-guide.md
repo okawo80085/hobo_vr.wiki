@@ -46,7 +46,7 @@ now that everything needed is installed:
 1. make sure the server is running
 2. open steam(if it wasn't already running)
 3. open steamvr, either through the library or by pressing the vr icon near your wallet balance
-4. if you have no image or the screen is black and it seems static, close steamvr and go to step 2
+4. if you have no image or the screen is black and it seems static, start a `poser`(more on those later)
 
 if all is well you should get a s small `steamvr status` window and a `headset view` window(if the view is solid red click on it)
 

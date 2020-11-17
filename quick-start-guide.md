@@ -28,7 +28,7 @@ open a command prompt(a terminal if you are on linux)
 
 and execute this command:
 ```
-pip install virtualreality==0.0.6
+pip install -U virtualreality
 ```
 
 #### running the server

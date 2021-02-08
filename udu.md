@@ -1,3 +1,5 @@
+> NOTICE: udu is the new standard for hobo_vr, the driver is already udu only, normal posers are not deprecated yet, but will be soon, also binding on other languages(e.g. c++) will only get udu poser templates by default. udu posers are more flexible compared to old posers, move to udu as soon as possible
+
 # what is udu?
 udu is black magic that allows you to do things like this
 
@@ -14,6 +16,8 @@ it allows you to change steamvr devices(not on the fly, you will need to restart
 > **⚠️WARNING⚠️ do *NOT* do this if you're new to hobo_vr's posers or python ⚠️WARNING⚠️**
 
 # how do i use it?
+> NOTICE: this shows the use of udu poser templates with python bindings only, but other language bindings are similar in use
+
 its simple really(don't worry, i'm lying)
 
 ### step 1)

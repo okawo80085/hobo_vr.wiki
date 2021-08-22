@@ -1,3 +1,5 @@
+> **⚠️⚠️⚠️ This page is out of date, proceed at your own risk!!! ⚠️⚠️⚠️**
+
 ## initial setup
 Software required:
 * [python 3.7.x](https://www.python.org/downloads/)

@@ -1,3 +1,6 @@
+> ***⚠️⚠️⚠️ This page is out of date, proceed at your own risk!!! ⚠️⚠️⚠️***
+
+
 > NOTICE: udu is the new standard for hobo_vr, the driver is already udu only, normal posers are not deprecated yet, but will be soon, also binding on other languages(e.g. c++) will only get udu poser templates by default. udu posers are more flexible compared to old posers, move to udu as soon as possible
 
 # what is udu?

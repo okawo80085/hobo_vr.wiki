@@ -190,4 +190,4 @@ The process of sending the messages is identical to the device messages, except 
 Not the best protocol in world but it works and is currently stable. However there is a work in progress V2 version of the driver protocol which is drastically different from V1 and tries to eliminate the weaknesses of the V1 as well as introduce more flexibility.
 
 # V2
-WIP
+coming soon™
